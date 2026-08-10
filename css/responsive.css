@@ -1,0 +1,333 @@
+/* =========================================
+   RESPONSIVE.CSS
+   Mobile | Tablet | Desktop
+========================================= */
+
+/* Large Laptop (1200px and below) */
+@media (max-width:1200px){
+
+section{
+    padding:70px 5%;
+}
+
+.navbar{
+    padding:18px 5%;
+}
+
+.hero-content h1{
+    font-size:55px;
+}
+
+}
+
+/* =========================================
+   Tablet (992px and below)
+========================================= */
+
+@media (max-width:992px){
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+    gap:40px;
+    padding-top:130px;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+
+.hero-content h1{
+    font-size:48px;
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+.special-card{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.special-card img{
+    height:320px;
+}
+
+.contact-wrapper{
+    grid-template-columns:1fr;
+}
+
+.footer-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* =========================================
+   Mobile Menu
+========================================= */
+
+@media (max-width:768px){
+
+.menu-toggle{
+    display:block;
+}
+
+.nav-links{
+    position:absolute;
+    top:80px;
+    left:-100%;
+    width:100%;
+    background:#fff;
+    flex-direction:column;
+    text-align:center;
+    padding:30px 0;
+    transition:.4s;
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+
+body.dark-mode .nav-links{
+    background:#1f2937;
+}
+
+.nav-links.active{
+    left:0;
+}
+
+.nav-links li{
+    margin:15px 0;
+}
+
+.hero{
+    min-height:auto;
+}
+
+.hero-content h1{
+    font-size:40px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+.section-title h2{
+    font-size:34px;
+}
+
+.about-content h2{
+    font-size:34px;
+}
+
+.special-info h3{
+    font-size:30px;
+}
+
+.special-info h2{
+    font-size:34px;
+}
+
+.features{
+    grid-template-columns:1fr;
+}
+
+.review-container{
+    grid-template-columns:1fr;
+}
+
+.footer-container{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.social-icons{
+    justify-content:center;
+}
+
+.categories{
+    justify-content:center;
+}
+
+.cart-sidebar{
+    width:100%;
+}
+
+.contact-info,
+.contact-form{
+    padding:25px;
+}
+
+.whatsapp{
+    width:58px;
+    height:58px;
+    font-size:30px;
+}
+
+.scroll-top{
+    width:50px;
+    height:50px;
+    bottom:95px;
+}
+
+}
+
+/* =========================================
+   Small Mobile (576px and below)
+========================================= */
+
+@media (max-width:576px){
+
+.hero-content h1{
+    font-size:34px;
+    line-height:1.2;
+}
+
+.hero-buttons{
+    flex-direction:column;
+    gap:15px;
+}
+
+.btn{
+    width:100%;
+    text-align:center;
+}
+
+.section-title h2{
+    font-size:30px;
+}
+
+.logo{
+    font-size:24px;
+}
+
+.food-title{
+    font-size:22px;
+}
+
+.price{
+    font-size:24px;
+}
+
+.food-content{
+    padding:18px;
+}
+
+.food-image{
+    height:210px;
+}
+
+.card-buttons{
+    flex-direction:column;
+}
+
+.whatsapp-order{
+    width:100%;
+    border-radius:40px;
+    height:48px;
+}
+
+.favorite{
+    width:38px;
+    height:38px;
+}
+
+.review-card{
+    padding:25px;
+}
+
+.review-card img{
+    width:80px;
+    height:80px;
+}
+
+.special-card{
+    padding:25px;
+}
+
+.contact-info h3{
+    font-size:28px;
+}
+
+.footer-container h2{
+    font-size:28px;
+}
+
+}
+
+/* =========================================
+   Very Small Devices (400px and below)
+========================================= */
+
+@media (max-width:400px){
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:15px;
+}
+
+.section-title h2{
+    font-size:26px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+.nav-icons button{
+    width:40px;
+    height:40px;
+}
+
+.food-image{
+    height:190px;
+}
+
+.food-title{
+    font-size:20px;
+}
+
+.price{
+    font-size:22px;
+}
+
+.cart-header h2{
+    font-size:22px;
+}
+
+}
+
+/* =========================================
+   Landscape Phones
+========================================= */
+
+@media (max-height:500px){
+
+.hero{
+    min-height:auto;
+    padding:140px 5% 60px;
+}
+
+}
+
+/* =========================================
+   Large Screens
+========================================= */
+
+@media (min-width:1400px){
+
+.container{
+    max-width:1350px;
+}
+
+.hero-content h1{
+    font-size:72px;
+}
+
+.menu-grid{
+    grid-template-columns:repeat(4,1fr);
+}
+
+}
