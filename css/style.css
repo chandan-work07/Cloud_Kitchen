@@ -8,7 +8,7 @@
    Root Variables
 ==========================*/
 
-:root{
+/* :root{
 
 --primary:#ff6b35;
 --secondary:#ff914d;
@@ -21,11 +21,29 @@
 --radius:18px;
 --transition:.35s ease;
 
+} */
+
+:root {
+    --primary: #ff6b35;
+    --secondary: #ff914d;
+
+    --dark: #121212;
+    --light: #ffffff;
+    --gray: #777;
+
+    --bg: #f8f9fa;
+    --card: #ffffff;
+    --section-bg: #fff8f3;
+
+    --shadow: 0 10px 30px rgba(0,0,0,.12);
+    --radius: 18px;
+    --transition: .35s ease;
 }
+
 
 /* Dark Mode */
 
-.dark-mode{
+/* .dark-mode{
 
 --bg:#111827;
 --card:#1f2937;
@@ -33,7 +51,18 @@
 --dark:#f4f4f4;
 --gray:#cfcfcf;
 
+} */
+
+body.dark-mode {
+    --dark: #f3f4f6;
+    --light: #ffffff;
+    --gray: #d1d5db;
+
+    --bg: #111827;
+    --card: #1f2937;
+    --section-bg: #0f172a;
 }
+
 
 /* ==========================
    Reset
@@ -181,13 +210,21 @@ gap:30px;
 
 }
 
-.nav-links a{
+/* .nav-links a{
 
 color:#333;
 font-weight:500;
 transition:.3s;
 
+} */
+
+.nav-links a {
+    color: var(--dark);
+    font-weight: 500;
+    transition: color .3s;
 }
+
+
 
 .nav-links a:hover{
 
@@ -469,7 +506,7 @@ color:var(--gray);
     FOOD CARD
 ==========================================*/
 
-.food-card{
+/* .food-card{
 
     background:var(--card);
     border-radius:20px;
@@ -478,7 +515,19 @@ color:var(--gray);
     transition:var(--transition);
     position:relative;
 
+} */
+.food-card{
+    background: var(--card);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
 }
+
 
 .food-card:hover{
 
@@ -544,10 +593,17 @@ color:var(--gray);
     FOOD CONTENT
 ==========================================*/
 
-.food-content{
+/* .food-content{
 
     padding:20px;
 
+} */
+
+.food-content{
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
 .food-category{
@@ -635,11 +691,17 @@ color:var(--gray);
     BUTTON GROUP
 ==========================================*/
 
-.card-buttons{
+/* .card-buttons{
 
     display:flex;
     gap:12px;
 
+} */
+
+.card-buttons{
+    margin-top: auto;
+    display: flex;
+    gap: 12px;
 }
 
 .add-cart{
@@ -926,8 +988,12 @@ color:var(--gray);
     TODAY'S SPECIAL
 ==========================================*/
 
-.special{
+/* .special{
     background:#fff8f3;
+} */
+
+.special {
+    background: var(--section-bg);
 }
 
 .special-card{
@@ -940,6 +1006,11 @@ color:var(--gray);
     box-shadow:var(--shadow);
     align-items:center;
 }
+
+/* .special-card {
+    background: var(--card);
+} */
+
 
 .special-card img{
     border-radius:20px;
