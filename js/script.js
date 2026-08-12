@@ -254,33 +254,75 @@ animatedElements.forEach(el => {
 // CONTACT FORM
 // ======================================
 
-const contactForm =
-document.querySelector(".contact-form form");
+// const contactForm =
+// document.querySelector(".contact-form form");
 
-if(contactForm){
+// if(contactForm){
 
-    contactForm.addEventListener("submit", e => {
+//     contactForm.addEventListener("submit", e => {
+
+//         e.preventDefault();
+
+//         const name =
+//         contactForm.querySelector("input[type='text']").value.trim();
+
+//         const email =
+//         contactForm.querySelector("input[type='email']").value.trim();
+
+//         const message =
+//         contactForm.querySelector("textarea").value.trim();
+
+//         if(name === "" || email === "" || message === ""){
+
+//             alert("Please fill all fields.");
+
+//             return;
+
+//         }
+
+//         alert("Thank you! We'll contact you shortly.");
+
+//         contactForm.reset();
+
+//     });
+
+// }
+
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+
+    contactForm.addEventListener("submit", (e) => {
 
         e.preventDefault();
 
-        const name =
-        contactForm.querySelector("input[type='text']").value.trim();
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const message = document.getElementById("message").value.trim();
 
-        const email =
-        contactForm.querySelector("input[type='email']").value.trim();
-
-        const message =
-        contactForm.querySelector("textarea").value.trim();
-
-        if(name === "" || email === "" || message === ""){
-
+        if (!name || !email || !phone || !message) {
             alert("Please fill all fields.");
-
             return;
-
         }
 
-        alert("Thank you! We'll contact you shortly.");
+        const whatsappMessage = `🍽️ *Hey!! Looking to connect with you*
+
+👤 Name: ${name}
+
+📧 Email: ${email}
+
+📱 Phone: ${phone}
+
+💬 Message:
+${message}`;
+
+        // Replace with your WhatsApp number
+        const businessNumber = "919901978471";
+
+        const whatsappURL = `https://wa.me/${businessNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+        window.open(whatsappURL, "_blank");
 
         contactForm.reset();
 
@@ -337,6 +379,42 @@ window.setTimeout(() => {
 },1000);
 
 
+
+
+//Whatsapp form submission
+
+
+const form = document.getElementById("contactForm");
+
+form.addEventListener("submit", function (e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+    const message = document.getElementById("message").value;
+
+    const whatsappMessage =
+`🍽️ *New Contact Form Submission*
+
+👤 Name: ${name}
+
+📧 Email: ${email}
+
+📱 Phone: ${phone}
+
+💬 Message:
+${message}`;
+
+    const whatsappURL =
+`https://wa.me/91XXXXXXXXXX?text=${encodeURIComponent(whatsappMessage)}`;
+
+    window.open(whatsappURL, "_blank");
+
+    form.reset();
+
+});
 // ======================================
 // END OF SCRIPT.JS
 // ======================================
