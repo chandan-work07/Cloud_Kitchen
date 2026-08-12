@@ -384,37 +384,37 @@ window.setTimeout(() => {
 //Whatsapp form submission
 
 
-const form = document.getElementById("contactForm");
+// const form = document.getElementById("contactForm");
 
-form.addEventListener("submit", function (e) {
+// form.addEventListener("submit", function (e) {
 
-    e.preventDefault();
+//     e.preventDefault();
 
-    const name = document.getElementById("name").value;
-    const email = document.getElementById("email").value;
-    const phone = document.getElementById("phone").value;
-    const message = document.getElementById("message").value;
+//     const name = document.getElementById("name").value;
+//     const email = document.getElementById("email").value;
+//     const phone = document.getElementById("phone").value;
+//     const message = document.getElementById("message").value;
 
-    const whatsappMessage =
-`🍽️ *New Contact Form Submission*
+//     const whatsappMessage =
+// `🍽️ *New Contact Form Submission*
 
-👤 Name: ${name}
+// 👤 Name: ${name}
 
-📧 Email: ${email}
+// 📧 Email: ${email}
 
-📱 Phone: ${phone}
+// 📱 Phone: ${phone}
 
-💬 Message:
-${message}`;
+// 💬 Message:
+// ${message}`;
 
-    const whatsappURL =
-`https://wa.me/919901978471?text=${encodeURIComponent(whatsappMessage)}`;
+//     const whatsappURL =
+// `https://wa.me/919901978471?text=${encodeURIComponent(whatsappMessage)}`;
 
-    window.open(whatsappURL, "_blank");
+//     window.open(whatsappURL, "_blank");
 
-    form.reset();
+//     form.reset();
 
-});
+// });
 // ======================================
 // END OF SCRIPT.JS
 // ======================================
