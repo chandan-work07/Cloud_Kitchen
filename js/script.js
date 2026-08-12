@@ -408,7 +408,7 @@ form.addEventListener("submit", function (e) {
 ${message}`;
 
     const whatsappURL =
-`https://wa.me/91XXXXXXXXXX?text=${encodeURIComponent(whatsappMessage)}`;
+`https://wa.me/919901978471?text=${encodeURIComponent(whatsappMessage)}`;
 
     window.open(whatsappURL, "_blank");
 
